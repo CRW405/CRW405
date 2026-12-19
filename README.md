@@ -32,7 +32,7 @@ Projects of mine I want to highlight:
 - [Learning Vulkan in C](https://github.com/CRW405/vulkanc)
 - [C++ Vulkan Bootstrap Engine](https://github.com/CRW405/oxide)
 - [Learning how OS's work by making my own in assembly and C](https://github.com/CRW405/os)
-- [Python SPH Fluid Sim (It's in python because my team didn't know C++)](https://github.com/CRW405/honorsSPH)
+- [Python SPH Fluid Sim](https://github.com/CRW405/honorsSPH)
 
 ## Interests
 
