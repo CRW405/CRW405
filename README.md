@@ -16,10 +16,10 @@ Programmer, Teacher, Student, Researcher.
 
 More info on my website.
 
-## About My Enviroment
+## About My Environment
 
 - OS: CachyOS
-- [Desktop Enviroment: Custom Hyprland + QS + Rofi](https://github.com/CRW405/hypr)
+- [Desktop Environment: Custom Hyprland + QS + Rofi](https://github.com/CRW405/hypr)
 - [Editor: Simplistic but IDE ready Neovim with no AI integration](https://github.com/CRW405/nvim)
 - Browser: Firefox / Librewolf
 - Terminal: Kitty + OMZ
