@@ -50,7 +50,7 @@ Projects of mine I want to highlight:
 - [Infinite Rock Paper Scissors in JS: Rock Paper Scissors and infinitely more](https://github.com/CRW405/rockPaperScissors/blob/main/game.js)
 - [First Person Movement Shooter Player Controller in Godot](https://github.com/CRW405/fps)
 
-## Etc
+### Etc
 
 - [OCU Programming 2 Group Project: Java Image Editor](https://github.com/CRW405/Prog2-team)
 - [Library of Babel simulator in Lisp (Racket)](https://github.com/CRW405/libB)
