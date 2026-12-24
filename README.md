@@ -33,7 +33,7 @@ Projects of mine I want to highlight:
 - [TACC REU HPC Research: How Well Do Your Tools Use Super-Computer Resources?](https://github.com/CRW405/REU-HPC-Research)
 - [Learning how OS's work by making my own in assembly and C](https://github.com/CRW405/os)
 - [Learning how programming languages work by making my own in C (WIP)](https://github.com/CRW405/lang)
-- [OCU Hackathon 2025 Team: Modular Computer Lab Management and Spyware Suite](https://github.com/CRW405/Hackathon2025)
+- [OCU Hackathon 2025 Team: Modular Computer Lab Management and Spyware Suite in Python](https://github.com/CRW405/Hackathon2025)
 
 ### Graphics and Simulation
 
@@ -41,7 +41,7 @@ Projects of mine I want to highlight:
 - [Learning Vulkan in C](https://github.com/CRW405/vulkanc)
 - [C ASCII Based Software Renderer](https://github.com/CRW405/CimpleRenderer)
 - [C Sand Sim and Text Based Renderer](https://github.com/CRW405/cimpleSand)
-- [Python SPH Fluid Sim Group Project](https://github.com/CRW405/honorsSPH)
+- [Honors Python SPH Fluid Sim Group Project](https://github.com/CRW405/honorsSPH)
 
 ### Games
 
