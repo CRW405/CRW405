@@ -29,16 +29,20 @@ More info on my website.
 Projects of mine I want to highlight:
 
 - [TACC REU HPC Research: How Well Do Your Tools Use Super-Computer Resources?](https://github.com/CRW405/REU-HPC-Research)
-- [Personal Website and JS Window Manager Library](https://github.com/CRW405/interweb/)
-- [Recursive Tic-Tac-Toe supporting Tic-Tac-Toe, Ultimate Tic-Tac-Toe, and Beyond](https://github.com/CRW405/uttt)
-- [C Sand Sim and Text Based Renderer](https://github.com/CRW405/cimpleSand)
-- [C ASCII Based Software Renderer](https://github.com/CRW405/CimpleRenderer)
-- [Learning Vulkan in C](https://github.com/CRW405/vulkanc)
-- [C++ Vulkan Bootstrap Engine](https://github.com/CRW405/oxide)
 - [Learning how OS's work by making my own in assembly and C](https://github.com/CRW405/os)
+- [Learning how programming languages work by making my own in C](https://github.com/CRW405/lang)
+
+- [C++ Vulkan Bootstrap Engine](https://github.com/CRW405/oxide)
+- [Learning Vulkan in C](https://github.com/CRW405/vulkanc)
+- [C ASCII Based Software Renderer](https://github.com/CRW405/CimpleRenderer)
+- [C Sand Sim and Text Based Renderer](https://github.com/CRW405/cimpleSand)
 - [Python SPH Fluid Sim](https://github.com/CRW405/honorsSPH)
+
+- [Personal Website and JS Window Manager Library](https://github.com/CRW405/interweb/)
 - [OCU Game Jam: Godot Rogue-Like Web-Crawler](https://github.com/CRW405/ocugamejam)
 - [OCU Programming 2 Project: Java Image Editor](https://github.com/CRW405/Prog2-team)
+
+- [Recursive Tic-Tac-Toe supporting Tic-Tac-Toe, Ultimate Tic-Tac-Toe, and Beyond](https://github.com/CRW405/uttt)
 - [Library of Babel simulator in Lisp (Racket)](https://github.com/CRW405/libB)
 - [Infinite Rock Paper Scissors in JS: Rock Paper Scissors ... N-1 N N+1 ...](https://github.com/CRW405/rockPaperScissors/blob/main/game.js)
 
