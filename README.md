@@ -55,6 +55,7 @@ Projects of mine I want to highlight:
 - [OCU Programming 2 Group Project: Java Image Editor](https://github.com/CRW405/Prog2-team)
 - [Library of Babel simulator in Lisp (Racket)](https://github.com/CRW405/libB)
 - [Personal Website and JS Window Manager Library](https://github.com/CRW405/interweb/)
+- [Spotify playlist manager DBMS Group Project](https://github.com/TxtrisSammi/Database-Project-1)
 
 ## Interests
 
