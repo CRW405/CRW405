@@ -29,7 +29,7 @@ More info on my website.
 Projects of mine I want to highlight:
 
 - [TACC REU HPC Research: How Well Do Your Tools Use Super-Computer Resources?](https://github.com/CRW405/REU-HPC-Research)
-- [Learning how OS's work by making my own in assembly and C](https://github.com/CRW405/os)
+- [Learning how OS's work by making my own in assembly and C (WIP)](https://github.com/CRW405/os)
 - [Learning how programming languages work by making my own in C](https://github.com/CRW405/lang)
 
 - [C++ Vulkan Bootstrap Engine](https://github.com/CRW405/oxide)
