@@ -2,7 +2,7 @@
 # Goodbye Space
 
 - Star my projects so I get a job.
-- [Check out my website!](https://crw405.github.io/interweb/)
+- [Check out my website!](katzmo.tel)
 - Cloud Computing is evil.
 - If an LLM is an abstraction layer, it's a pretty bad one.
 
@@ -14,7 +14,7 @@ Programmer, Teacher, Student, Researcher.
 - iCode Instructor
 - Vim Enjoyer
 
-More info on my website.
+More info on my [website](katzmo.tel).
 
 ## About My Environment
 
