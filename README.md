@@ -48,7 +48,7 @@ Projects of mine I want to highlight:
 - [OCU Game Jam Team: Godot Rogue-Like Web-Crawler](https://github.com/CRW405/ocugamejam)
 - [Recursive Tic-Tac-Toe supporting Tic-Tac-Toe, Ultimate Tic-Tac-Toe, and Beyond](https://github.com/CRW405/uttt)
 - [Infinite Rock Paper Scissors in JS: Rock Paper Scissors and infinitely more](https://github.com/CRW405/rockPaperScissors/blob/main/game.js)
-- [First Person Movement Shooter Player Controller in Godot](https://github.com/CRW405/fps)
+- [Boomer Shooter / Movement Shooter / Arena Shooter / Parkour Platformer Player Controller in Godot](https://github.com/CRW405/fps)
 
 ### Etc
 
